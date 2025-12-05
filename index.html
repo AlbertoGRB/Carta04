@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>A pessoa que mudou meu 2025 💌</title>
+
+    <style>
+        :root {
+            --bg1: #2b0013;
+            --bg2: #4a001f;
+            --card: #fff0f6;
+            --ink: #3a0012;
+            --accent: #ff1f6b;
+            --glow: #ff7abf;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: radial-gradient(1200px 800px at 50% 0%, rgba(255, 71, 144, .12), transparent 60%),
+                linear-gradient(180deg, var(--bg1), var(--bg2));
+            color: var(--ink);
+            font-family: "Poppins", system-ui, Arial;
+            min-height: 100vh;
+            overflow-y: auto;
+        }
+
+        .wrap {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 24px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .gate-card,
+        .card {
+            background: var(--card);
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(255, 31, 107, .35);
+            padding: 22px;
+            position: relative;
+            z-index: 1;
+        }
+
+        #gate,
+        #app {
+            position: relative;
+            z-index: 1;
+        }
+
+        /* ★ CAPA DA CARTA COM A FOTO DO CASAL */
+        .cover {
+            width: 100%;
+            height: 360px;
+            border-radius: 18px;
+            object-fit: cover;
+            object-position: center;
+            /* mantém os dois rostos visíveis */
+            border: 2px solid var(--accent);
+            box-shadow: 0 0 20px rgba(255, 31, 107, .4);
+        }
+
+        h1 {
+            font-size: 30px;
+            margin: 18px 0 8px;
+            color: var(--accent);
+            text-shadow: 0 0 10px var(--glow);
+        }
+
+        .muted {
+            color: #555;
+            font-size: 16px;
+        }
+
+        .content {
+            font-size: 18px;
+            line-height: 1.9;
+            margin-top: 10px;
+            color: #3a0012;
+        }
+
+        .content p {
+            margin: 0 0 18px 0;
+            text-align: left;
+        }
+
+        .controls {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-top: 16px;
+            justify-content: center;
+        }
+
+        button {
+            padding: 10px 16px;
+            border-radius: 12px;
+            border: none;
+            cursor: pointer;
+            font-weight: 600;
+            background: linear-gradient(135deg, #ff1f6b, #ff7abf);
+            color: #fff;
+            box-shadow: 0 6px 18px rgba(255, 71, 144, .4);
+            transition: transform .1s ease;
+        }
+
+        button:hover {
+            transform: scale(1.05);
+        }
+
+        .rain-area {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            overflow: hidden;
+            z-index: 0;
+            opacity: .9;
+        }
+
+        .heart {
+            position: absolute;
+            font-size: 22px;
+            top: -40px;
+            animation: fall linear forwards, sway ease-in-out infinite;
+            will-change: top, transform, opacity;
+            text-shadow: 0 6px 14px rgba(0, 0, 0, .25);
+        }
+
+        @keyframes fall {
+            to {
+                top: 110vh;
+                opacity: 0;
+            }
+        }
+
+        @keyframes sway {
+            0% {
+                transform: translateX(0);
+            }
+
+            50% {
+                transform: translateX(20px);
+            }
+
+            100% {
+                transform: translateX(0);
+            }
+        }
+
+        .center {
+            min-height: 100vh;
+            display: grid;
+            place-items: center;
+            padding: 24px;
+        }
+
+        .music-card {
+            background: #ffe6ef;
+            padding: 16px;
+            border-radius: 20px;
+            margin-top: 20px;
+            box-shadow: 0 6px 18px rgba(255, 0, 90, 0.15);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- TELA INICIAL -->
+    <div id="gate" class="center">
+        <div class="gate-card" style="max-width:420px;width:100%;text-align:center;">
+            <h1>💌 Uma carta para você</h1>
+            <p class="muted">Você deseja abrir esta carta?</p>
+
+            <div class="controls">
+                <button id="yesBtn">Sim</button>
+                <button id="noBtn">Não</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- CONTEÚDO DA CARTA -->
+    <main id="app" style="display:none;">
+        <div class="wrap">
+
+            <!-- ★ SUA FOTO DO CASAL -->
+            <img class="cover"
+                src="https://bbzegvwdqchoysoajamv.supabase.co/storage/v1/object/public/fotoeu/Alberto/eu.jpeg"
+                alt="Foto do casal" />
+
+            <div class="card" style="margin-top:16px;">
+                <h1>A pessoa que mudou meu 2025 💖</h1>
+
+                <div class="content">
+                    <p>Sabe… tem algo em você que me chama de um jeito que eu não sei explicar. É como se a nossa
+                        sintonia fosse feita do mesmo material da música <strong>“Aliança”</strong>: sem pressa, sem
+                        barulho, mas intensa o suficiente pra mover um mundo inteiro dentro da gente.</p>
+
+                    <p>E quanto mais eu te conheço, mais eu entendo aquele verso que diz:<br>
+                        <em>“se eu não te vejo, eu me desfaço.”</em>
+                    </p>
+
+                    <p>Sua presença reorganiza tudo por aqui. Coloca cor no que era cinza, acalma o que era tempestade,
+                        acende luz no que ninguém via.</p>
+
+                    <p>Eu gosto do jeito que você entra na minha vida como quem não exige nada, mas ainda assim muda
+                        tudo. Gosto do jeito que sua voz encaixa no meu silêncio, do jeito que sua risada combina com
+                        meus dias, do jeito que você existe simplesmente isso já me basta.</p>
+
+                    <p>E quando a música diz <em>“vou te seguir, viajar sozinha nunca mais”</em>, eu penso que, mesmo
+                        quando cada um está no seu caminho, existe algo nosso caminhando junto. Uma aliança invisível.
+                        Uma promessa que não precisa ser dita só sentida.</p>
+
+                    <p>Se tem algo que eu aprendi com <strong>Tribalistas – Aliança</strong>, é que amar é reconhecer no
+                        outro o porto e o movimento ao mesmo tempo. É se encontrar enquanto se perde, é se entregar
+                        enquanto se descobre.</p>
+
+                    <p>E com você… tudo isso faz sentido.</p>
+                    <p>[Ass: Eu]
+                </div>
+
+                <!-- CARD DA MÚSICA -->
+                <div class="music-card">
+
+                    <div style="display:flex;align-items:center;gap:16px;">
+
+                        <img src="https://bbzegvwdqchoysoajamv.supabase.co/storage/v1/object/public/fotoeu/Alberto/Capa-Tribalistas.png"
+                            style="width:70px;height:70px;border-radius:12px;object-fit:cover;">
+
+                        <div style="flex:1;">
+                            <div style="font-weight:600;font-size:18px;color:#700;">Aliança – Tribalistas</div>
+                            <div style="font-size:14px;color:#aa5577;">MARISA MONTE</div>
+                            <div style="font-size:13px;color:#884;">Duração: 4:11</div>
+                        </div>
+
+                        <a href="https://www.youtube.com/watch?v=moINq-uxPtY" target="_blank"
+                            style="font-size:22px;color:#ff1f6b;text-decoration:none;">↗</a>
+
+                    </div>
+
+                    <audio id="musicPlayer" autoplay hidden>
+                        <source src="Aliança - Tribalistas.mp3" type="audio/mpeg">
+                    </audio>
+
+                </div>
+
+            </div>
+        </div>
+
+        <div id="rain" class="rain-area" aria-hidden="true"></div>
+    </main>
+
+    <script>
+        const gate = document.getElementById("gate");
+        const app = document.getElementById("app");
+        const yesBtn = document.getElementById("yesBtn");
+        const noBtn = document.getElementById("noBtn");
+        const player = document.getElementById("musicPlayer");
+        const rain = document.getElementById("rain");
+
+        const ICONS = ['💖', '💞', '❤️', '💘', '💕', '🌹'];
+
+        function spawnHeart() {
+            const el = document.createElement('div');
+            el.className = 'heart';
+            el.textContent = ICONS[Math.floor(Math.random() * ICONS.length)];
+
+            const left = Math.random() * 100;
+            const dur = 6 + Math.random() * 6;
+            const sway = 2 + Math.random() * 2;
+            const size = 22 + Math.random() * 16;
+
+            el.style.left = left + 'vw';
+            el.style.fontSize = size + 'px';
+            el.style.animationDuration = dur + 's, ' + sway + 's';
+
+            rain.appendChild(el);
+            setTimeout(() => el.remove(), dur * 1000 + 300);
+        }
+
+        function startRain() {
+            setInterval(spawnHeart, 160);
+            for (let i = 0; i < 25; i++) setTimeout(spawnHeart, i * 60);
+        }
+
+        yesBtn.addEventListener("mouseover", () => {
+            yesBtn.style.transform = `translate(${Math.random() * 200 - 100}px, ${Math.random() * 200 - 100}px)`;
+        });
+
+        noBtn.addEventListener("click", () => {
+            gate.style.display = "none";
+            app.style.display = "block";
+            player.play();
+            startRain();
+        });
+    </script>
+
+</body>
+
+</html>
